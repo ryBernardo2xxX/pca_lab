@@ -1,0 +1,5 @@
+docs
+secrets
+node_modules
+.env
+.git
